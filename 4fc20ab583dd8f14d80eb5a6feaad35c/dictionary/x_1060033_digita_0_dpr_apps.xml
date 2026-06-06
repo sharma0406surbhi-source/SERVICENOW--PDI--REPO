@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="3a63063983dd8f14d80eb5a6feaad388" label="DPR Apps " max_length="40" name="x_1060033_digita_0_dpr_apps" type="collection">
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Application Owner" max_length="32" name="application_owner" reference="sys_user" type="reference"/>
+        <element label="Application Desription" max_length="40" name="application_desription" type="string"/>
+        <element label="Application usage" max_length="40" name="application_usage" type="string"/>
+        <index name="index">
+            <element name="application_owner"/>
+        </index>
+    </element>
+</database>

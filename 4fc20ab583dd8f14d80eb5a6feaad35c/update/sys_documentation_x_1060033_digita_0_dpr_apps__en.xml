@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="" label="DPR Apps " language="en" table="x_1060033_digita_0_dpr_apps">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element/>
+            <help/>
+            <hint/>
+            <label>DPR Apps </label>
+            <language>en</language>
+            <name>x_1060033_digita_0_dpr_apps</name>
+            <plural>DPR Apps s</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-06 12:34:19</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>DPR Apps</sys_name>
+            <sys_package display_value="Digital Product Release App" source="x_1060033_digita_0">4fc20ab583dd8f14d80eb5a6feaad35c</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Digital Product Release App">4fc20ab583dd8f14d80eb5a6feaad35c</sys_scope>
+            <sys_update_name>sys_documentation_x_1060033_digita_0_dpr_apps__en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-06 12:34:19</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

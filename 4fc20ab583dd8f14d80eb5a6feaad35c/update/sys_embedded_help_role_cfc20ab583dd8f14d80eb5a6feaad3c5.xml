@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>1000</order>
+        <role display_value="x_1060033_digita_0.user" name="x_1060033_digita_0.user">0bc20ab583dd8f14d80eb5a6feaad3c3</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-06 12:31:36</sys_created_on>
+        <sys_id>cfc20ab583dd8f14d80eb5a6feaad3c5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>0bc20ab583dd8f14d80eb5a6feaad3c3</sys_name>
+        <sys_package display_value="Digital Product Release App" source="x_1060033_digita_0">4fc20ab583dd8f14d80eb5a6feaad35c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Digital Product Release App">4fc20ab583dd8f14d80eb5a6feaad35c</sys_scope>
+        <sys_update_name>sys_embedded_help_role_cfc20ab583dd8f14d80eb5a6feaad3c5</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-06 12:31:36</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>
